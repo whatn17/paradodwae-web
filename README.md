@@ -10,7 +10,7 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory paradodwae-web
 → http://127.0.0.1:8765/ . 확인 스크린샷은 `_확인/`(저장소에 올리지 않음).
 
 ## 영상과 캡처
-- 시연 영상: 유튜브 일부 공개 https://youtu.be/Dz6o2qmpiJY 를 `iframe`으로 넣었다.
+- 시연 영상: 유튜브 일부 공개 https://youtu.be/R_fvEgmejUc 를 `iframe`으로 넣었다.
 - 빌더 화면: `img/s1·s2a·s2b·s3·s4.webp`. `be-my-agent/영상/hires/`의 PNG를 가로 2000px WebP로 줄인 것이다. 계정 표시는 없고, 보이는 가게 코드 BGNW7W는 시연용이다. 이미지를 누르면 원본 크기로 열린다.
 
 ## 디자인
